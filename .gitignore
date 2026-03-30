@@ -1,0 +1,14 @@
+# Vector database
+chroma_db/
+db/
+vector_db/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
